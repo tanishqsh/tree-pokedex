@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#1a1a2e">
+  <title>Tree Pokédex</title>
+  <link rel="manifest" href="/assets/manifest-CmIxKyex.json">
+  <script type="module" crossorigin src="/assets/index-DIWrag5h.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CnuxWqJ1.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header class="header">
+      <h1>🌳 Tree Pokédex</h1>
+      <div class="stats">
+        <span id="tree-count">0</span> / <span id="total-species">∞</span> Discovered
+      </div>
+    </header>
+
+    <!-- Main Views -->
+    <main id="main-view">
+      <!-- Camera Capture View -->
+      <div id="capture-view" class="view active">
+        <div class="capture-container">
+          <div class="pokeball-container">
+            <div class="pokeball">
+              <div class="pokeball-button"></div>
+            </div>
+          </div>
+          <input type="file" id="camera-input" accept="image/*" capture="environment" style="display: none;">
+          <button id="capture-btn" class="btn-primary">
+            <span class="btn-icon">📷</span>
+            Discover New Tree
+          </button>
+        </div>
+        
+        <button id="view-collection-btn" class="btn-secondary">
+          View Collection
+        </button>
+      </div>
+
+      <!-- Collection Grid View -->
+      <div id="collection-view" class="view">
+        <div class="collection-grid" id="collection-grid">
+          <!-- Tree cards will be inserted here -->
+        </div>
+        <button id="back-to-capture-btn" class="btn-secondary">
+          Back to Capture
+        </button>
+      </div>
+
+      <!-- Tree Detail View -->
+      <div id="detail-view" class="view">
+        <div class="tree-card" id="tree-detail-card">
+          <!-- Detail card will be populated here -->
+        </div>
+        <button id="back-to-collection-btn" class="btn-secondary">
+          Back to Collection
+        </button>
+      </div>
+
+      <!-- Loading/Identifying View -->
+      <div id="loading-view" class="view">
+        <div class="loading-container">
+          <div class="pokeball-spin"></div>
+          <h2>Identifying tree...</h2>
+          <p>Analyzing with AI vision...</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Discovery Animation Overlay -->
+    <div id="discovery-overlay" class="discovery-overlay">
+      <div class="discovery-content">
+        <h1 class="discovery-title">New Tree Discovered!</h1>
+        <div class="discovery-card" id="discovery-card">
+          <!-- Discovered tree card -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
